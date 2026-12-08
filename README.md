@@ -12,13 +12,14 @@ npm run dev
 
 - URL: `http://localhost:5510`
 - Studio: `#/studio`
-- Label: `#/label?p=<product>&b=<brand>&r=<regulation>&l=<lang>`
+- Label final: `view.html?p=<product>&b=<brand>&r=<regulation>&l=<lang>`
 
 ## Scripts
 
 - `npm run dev`
 - `npm run typecheck`
 - `npm run build`
+- `npm run build:pages`
 - `npm run preview`
 
 ## Structure

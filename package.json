@@ -4,7 +4,9 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "vite --host --port 5510 --strictPort",
-    "build": "vite build",
+    "build": "vite build && npm run copy-static",
+    "build:pages": "vite build --base=./ && npm run copy-static",
+    "copy-static": "node scripts/copy-static.mjs",
     "preview": "vite preview --port 4174",
     "typecheck": "tsc --noEmit"
   },
