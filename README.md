@@ -1,6 +1,7 @@
-﻿# Digital Labelling V2
+﻿# Digital Labelling Studio
 
-Socle isole React + TypeScript, separe du projet legacy.
+Projet React + TypeScript pour piloter la generation de labels digitaux
+en gardant le parcours Studio historique.
 
 ## Lancement
 
@@ -22,9 +23,9 @@ npm run dev
 
 ## Structure
 
-- `src/pages/StudioPage.tsx`
-- `src/pages/LabelPage.tsx`
-- `src/engine.ts`
-- `src/data.ts`
+- `src/pages/StudioPage.tsx` (parcours studio)
+- `src/pages/LabelPage.tsx` (rendu label)
+- `src/engine.ts` (regles blocks + validations)
+- `src/data.ts` (chargement catalog/data)
 - `data/`
 - `assets/`

@@ -1,13 +1,21 @@
-import type { Brand } from './types';
+﻿import type { Brand } from './types';
 
 type UiMap = Record<string, string>;
 
 const UI: Record<string, UiMap> = {
   en: {
-    appTitle: 'Digital Labelling Studio V2',
-    appSub: 'Clean React + TypeScript baseline',
+    appTitle: 'Digital Labelling Studio',
+    appSub: '',
+    category: 'Category',
+    allCategories: 'All categories',
+    noProductsInCategory: 'No product in this category',
+    catFragrance: 'Fragrance',
+    catMakeup: 'Makeup',
+    catSkincare: 'Skincare',
+    catHaircare: 'Haircare',
+    catOther: 'Other',
     product: 'Product',
-    house: 'House',
+    brands: 'Brands',
     market: 'Market',
     language: 'Language',
     optionalBlocks: 'Optional blocks',
@@ -51,10 +59,18 @@ const UI: Record<string, UiMap> = {
     backStudio: 'Back to studio'
   },
   fr: {
-    appTitle: 'Digital Labelling Studio V2',
-    appSub: 'Base propre React + TypeScript',
+    appTitle: 'Digital Labelling Studio',
+    appSub: '',
+    category: 'Categorie',
+    allCategories: 'Toutes les categories',
+    noProductsInCategory: 'Aucun produit dans cette categorie',
+    catFragrance: 'Parfum',
+    catMakeup: 'Maquillage',
+    catSkincare: 'Soin',
+    catHaircare: 'Capillaire',
+    catOther: 'Autre',
     product: 'Produit',
-    house: 'Maison',
+    brands: 'Brands',
     market: 'Marche',
     language: 'Langue',
     optionalBlocks: 'Blocs optionnels',
@@ -98,10 +114,18 @@ const UI: Record<string, UiMap> = {
     backStudio: 'Retour studio'
   },
   zh: {
-    appTitle: 'Digital Labelling Studio V2',
-    appSub: 'React + TypeScript',
+    appTitle: 'Digital Labelling Studio',
+    appSub: '',
+    category: 'Category',
+    allCategories: 'All categories',
+    noProductsInCategory: 'No product in this category',
+    catFragrance: 'Fragrance',
+    catMakeup: 'Makeup',
+    catSkincare: 'Skincare',
+    catHaircare: 'Haircare',
+    catOther: 'Other',
     product: 'Product',
-    house: 'House',
+    brands: 'Brands',
     market: 'Market',
     language: 'Language',
     optionalBlocks: 'Optional blocks',

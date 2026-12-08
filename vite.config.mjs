@@ -1,4 +1,5 @@
-﻿import { defineConfig } from 'vite';
+﻿import { resolve } from 'node:path';
+import { defineConfig } from 'vite';
 
 export default defineConfig({
   server: {
@@ -10,5 +11,13 @@ export default defineConfig({
     host: true,
     port: 4174,
     strictPort: true
+  },
+  build: {
+    rollupOptions: {
+      input: {
+        index: resolve(process.cwd(), 'index.html'),
+        view: resolve(process.cwd(), 'view.html')
+      }
+    }
   }
 });

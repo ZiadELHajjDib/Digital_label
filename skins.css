@@ -1,0 +1,44 @@
+/* Per-house skins for the digital label (view.html). Content is identical across houses;
+   only typography, header and buttons change. Dior has no skin: it uses the base styles.css as is. */
+
+/* ---------- Louis Vuitton: monochrome, geometric sans, pill buttons, centred wordmark ---------- */
+[data-skin="lv"] body { letter-spacing: .4px; }
+[data-skin="lv"] .gate__top { position: relative; justify-content: center; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+[data-skin="lv"] .gate__top .lang { position: absolute; right: var(--pad); top: calc(26px + env(safe-area-inset-top)); }
+[data-skin="lv"] .eyebrow { font-size: 12px; letter-spacing: 1px; color: var(--mut); }
+[data-skin="lv"] .lbl h1 { font-weight: 400; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; letter-spacing: .4px; }
+[data-skin="lv"] .lbl__sub { font-style: normal; font-size: 18px; letter-spacing: .4px; }
+[data-skin="lv"] .lbl__note { font-style: normal; font-size: 14px; }
+[data-skin="lv"] .lbl .meta dd { font-weight: 400; font-size: 20px; }
+[data-skin="lv"] .meta dt, [data-skin="lv"] .lkv dt { font-size: 11px; letter-spacing: 1px; }
+[data-skin="lv"] .lsec__t { font-weight: 400; font-size: clamp(20px, 2vw, 24px); letter-spacing: .4px; }
+[data-skin="lv"] .lsteps li { font-weight: 400; font-size: 16px; line-height: 1.6; }
+[data-skin="lv"] .lsteps li::before { font-style: normal; }
+[data-skin="lv"] .lwarn li { font-weight: 400; font-size: 16px; line-height: 1.6; }
+[data-skin="lv"] .gate__input { font-weight: 400; font-size: 20px; letter-spacing: .1em; }
+[data-skin="lv"] .lbatch .gate__input { font-size: 20px; }
+[data-skin="lv"] .gate__input::placeholder { font-style: normal; }
+[data-skin="lv"] .cta { width: auto; gap: 28px; padding: 13px 32px; font-size: 14px; letter-spacing: .4px; text-transform: none; }
+[data-skin="lv"] .cta::after { display: none; }
+[data-skin="lv"] .gate__foot { font-style: normal; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+
+/* ---------- Maison Francis Kurkdjian: Bodoni titles over a grotesque, gold monogram, square buttons ---------- */
+[data-skin="mfk"] .cn__top .brand__logo { height: 38px; }
+[data-skin="mfk"] .cn__name { font-family: var(--font-display); font-weight: 400; }
+[data-skin="mfk"] .cn__badge { letter-spacing: 1px; }
+[data-skin="mfk"] .gate__top { padding-bottom: 18px; border-bottom: 1px solid var(--line); align-items: center; }
+[data-skin="mfk"] .brand { color: var(--accent); }
+[data-skin="mfk"] .eyebrow { font-size: 12px; font-weight: 500; letter-spacing: 1px; }
+[data-skin="mfk"] .lbl h1 { font-weight: 400; font-size: clamp(34px, 5.6vw, 60px); line-height: 1.1; letter-spacing: 0; }
+[data-skin="mfk"] .lbl__sub { font: 400 15px/1.5 var(--font-body); letter-spacing: 0; }
+[data-skin="mfk"] .lbl__note { font: 400 14px/1.6 var(--font-body); }
+[data-skin="mfk"] .lbl .meta dd { font-size: 22px; font-weight: 400; }
+[data-skin="mfk"] .meta dt, [data-skin="mfk"] .lkv dt { font-size: 11px; font-weight: 500; letter-spacing: 1px; }
+[data-skin="mfk"] .lsec__t { font-weight: 400; font-size: clamp(24px, 2.4vw, 30px); letter-spacing: 0; }
+[data-skin="mfk"] .lsteps li { font: 400 16px/1.6 var(--font-body); }
+[data-skin="mfk"] .lsteps li::before { font-style: normal; font-family: var(--font-display); }
+[data-skin="mfk"] .lwarn li { font: 400 16px/1.6 var(--font-body); }
+[data-skin="mfk"] .gate__input { font: 400 22px/1.2 var(--font-body); letter-spacing: .1em; }
+[data-skin="mfk"] .gate__input::placeholder { font-style: normal; }
+[data-skin="mfk"] .cta { font-size: 12px; font-weight: 500; letter-spacing: 1px; }
+[data-skin="mfk"] .gate__foot { background: var(--stage); font: 400 11px/1 var(--font-body); letter-spacing: 1px; text-transform: uppercase; }
