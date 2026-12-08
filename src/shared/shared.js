@@ -2,7 +2,21 @@
 
 export const cleanId = (s) => (s || '').replace(/[^a-zA-Z0-9_-]/g, '');
 export const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//i.test(u) ? u : null);
-export const localOrSafe = (u) => (typeof u === 'string' && (safeUrl(u) || !/^[a-z][a-z0-9+.-]*:/i.test(u)) ? u : null);
+
+const APP_BASE = import.meta.env.BASE_URL || '/';
+
+export const localOrSafe = (u) => {
+  if (typeof u !== 'string') return null;
+  if (safeUrl(u)) return u;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return null;
+
+  if (u.startsWith('/')) {
+    const base = APP_BASE.endsWith('/') ? APP_BASE.slice(0, -1) : APP_BASE;
+    return `${base}${u}`;
+  }
+
+  return `${APP_BASE}${u}`;
+};
 
 // Minimal DOM builder; text goes through textContent so data can never inject markup.
 export function h(tag, attrs = {}, ...children) {

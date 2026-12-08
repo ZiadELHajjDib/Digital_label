@@ -81,6 +81,7 @@ const GAP_LABELS: Record<string, string> = {
 const DRAFT_KEY = 'labelStudio.draft.v1';
 const defaultDb = (): DbState => ({ catalog: null, products: new Map(), brands: new Map(), regs: new Map(), lots: {} });
 const initialState = (): StudioState => ({ step: 0, productId: '', brandId: '', brandTouched: false, regId: '', lang: '', lotCode: '', hidden: [] });
+const APP_BASE = import.meta.env.BASE_URL || '/';
 
 const clamp = (value: number, min: number, max: number) => Math.max(min, Math.min(max, value));
 
@@ -99,7 +100,13 @@ function localOrSafe(value: unknown): string | null {
   if (typeof value !== 'string') return null;
   if (/^https?:\/\//i.test(value)) return value;
   if (/^[a-z][a-z0-9+.-]*:/i.test(value)) return null;
-  return value;
+
+  if (value.startsWith('/')) {
+    const base = APP_BASE.endsWith('/') ? APP_BASE.slice(0, -1) : APP_BASE;
+    return `${base}${value}`;
+  }
+
+  return `${APP_BASE}${value}`;
 }
 
 function gapLabel(item: string): string {
@@ -422,7 +429,7 @@ export function StudioPage() {
                         onClick={() => pickProduct(id)}
                       >
                         <span className="radio" />
-                        <span className="thumb">{item?.image ? <img src={item.image} alt="" /> : null}</span>
+                        <span className="thumb">{item?.image ? <img src={localOrSafe(item.image) || undefined} alt="" /> : null}</span>
                         <span className="cell">
                           <b>{toEnglish(item?.name)}</b>
                           <small>{[toEnglish(item?.subtitle), item?.size].filter(Boolean).join(' - ')}</small>
