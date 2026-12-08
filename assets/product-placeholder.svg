@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d6cdbd"/>
+      <stop offset=".35" stop-color="#f6f2ea"/>
+      <stop offset=".7" stop-color="#e6dfd2"/>
+      <stop offset="1" stop-color="#cbc1b0"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8bd8a" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#c9a468" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#111"/>
+      <stop offset=".4" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="452" rx="110" ry="11" fill="url(#shadow)"/>
+  <path d="M130 232Q130 198 162 192H238Q270 198 270 232V432Q270 450 252 450H148Q130 450 130 432Z" fill="url(#glass)" stroke="#bdb3a2" stroke-width=".8"/>
+  <path d="M131 262H269V432Q269 449 252 449H148Q131 449 131 432Z" fill="url(#liquid)"/>
+  <rect x="196" y="200" width="8" height="215" rx="4" fill="#fff" fill-opacity=".45" stroke="#bdb3a2" stroke-width=".5"/>
+  <rect x="144" y="214" width="7" height="205" rx="3.5" fill="#fff" fill-opacity=".5"/>
+  <rect x="166" y="158" width="68" height="38" rx="3" fill="url(#dark)"/>
+  <rect x="166" y="172" width="68" height="1" fill="#9c7a4b"/>
+  <rect x="184" y="64" width="32" height="98" rx="16" fill="url(#dark)"/>
+  <rect x="190" y="78" width="3" height="60" rx="1.5" fill="#fff" fill-opacity=".14"/>
+  <text x="200" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="4" fill="#3b362f">MAISON</text>
+  <rect x="178" y="364" width="44" height=".8" fill="#9c7a4b"/>
+  <text x="200" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="6.5" letter-spacing="2" fill="#7a7368">SERUM · 30 ML</text>
+</svg>

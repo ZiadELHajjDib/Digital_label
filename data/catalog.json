@@ -1,0 +1,17 @@
+{
+  "products": [
+    { "id": "sauvage-edp", "name": "Sauvage Eau de Parfum 100 ml", "brand": "dior" },
+    { "id": "demo", "name": "Radiance Serum 30 ml (demo)", "brand": "maison" }
+  ],
+  "brands": [
+    { "id": "dior", "name": "Dior" },
+    { "id": "lfb", "name": "Louis Vuitton (LFB)" },
+    { "id": "mfk", "name": "Maison Francis Kurkdjian (MFK)" },
+    { "id": "maison", "name": "Generic maison (demo)" }
+  ],
+  "regulations": [
+    { "id": "eu", "name": "European Union" },
+    { "id": "cn", "name": "China" },
+    { "id": "us", "name": "United States" }
+  ]
+}

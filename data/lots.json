@@ -1,0 +1,26 @@
+{
+  "1A01": {
+    "product": "sauvage-edp",
+    "manufactured": "2026-03-16",
+    "bestBefore": "2029-03",
+    "site": { "name": "LVMH Fragrance Brands", "city": "Saint-Jean-de-Braye", "country": { "fr": "France", "en": "France", "zh": "法国" } }
+  },
+  "1A02": {
+    "product": "sauvage-edp",
+    "manufactured": "2026-04-21",
+    "bestBefore": "2029-04",
+    "site": { "name": "LVMH Fragrance Brands", "city": "Saint-Jean-de-Braye", "country": { "fr": "France", "en": "France", "zh": "法国" } }
+  },
+  "1B01": {
+    "product": "sauvage-edp",
+    "manufactured": "2026-06-08",
+    "bestBefore": "2029-06",
+    "site": { "name": "LVMH Fragrance Brands", "city": "Saint-Jean-de-Braye", "country": { "fr": "France", "en": "France", "zh": "法国" } }
+  },
+  "1C01": {
+    "product": "demo",
+    "manufactured": "2026-02-10",
+    "bestBefore": "2028-02",
+    "site": { "name": "Example Laboratories SAS", "city": "Paris", "country": { "fr": "France", "en": "France", "zh": "法国" } }
+  }
+}

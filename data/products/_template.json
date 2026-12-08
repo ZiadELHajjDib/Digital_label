@@ -1,0 +1,53 @@
+{
+  "id": "product-id",
+  "brand": "brand-id",
+  "category": { "fr": "Catégorie", "en": "Category" },
+  "name": { "fr": "Nom du produit", "en": "Product name" },
+  "subtitle": { "fr": "Sous-titre", "en": "Subtitle" },
+  "size": "100 ml",
+  "buyUrl": "https://example.com/product-page",
+  "description": { "fr": "Description du produit.", "en": "Product description." },
+
+  "image": "assets/product-id/placeholder.svg",
+  "heroImage": "assets/product-id/hero.webp",
+  "cutout": "assets/product-id/cutout.png",
+  "heroTitle": true,
+
+  "keyIngredients": [
+    { "name": { "fr": "Ingrédient clé", "en": "Key ingredient" }, "text": { "fr": "Rôle ou origine", "en": "Role or origin" } }
+  ],
+  "ingredients": [
+    { "inci": "Aqua (Water)", "function": { "fr": "Solvant", "en": "Solvent" } },
+    { "inci": "Limonene", "allergen": true }
+  ],
+
+  "usage": {
+    "steps": [ { "fr": "Étape d'utilisation.", "en": "Usage step." } ],
+    "warnings": [ { "fr": "Précaution.", "en": "Warning." } ]
+  },
+
+  "sustainability": {
+    "packaging": [
+      { "part": { "fr": "Flacon", "en": "Bottle" }, "material": { "fr": "Consigne de tri", "en": "Sorting instruction" }, "disposal": "recycle" }
+    ],
+    "notes": [ { "fr": "Engagement ou note environnementale.", "en": "Environmental note." } ]
+  },
+
+  "label": {
+    "netContent": "100 ml",
+    "shelfLife": { "fr": "Durée de conservation", "en": "Shelf life" },
+    "registrant": { "name": "Raison sociale", "address": "Adresse" },
+    "manufacturer": { "name": "Fabricant", "address": "Adresse", "license": null },
+    "origin": { "fr": "Pays", "en": "Country" },
+    "standard": { "fr": "Référentiel applicable", "en": "Applicable standard" },
+    "warnings": {
+      "critical": [ { "fr": "Avertissement essentiel (reste sur l'emballage).", "en": "Essential warning (stays on the packaging)." } ],
+      "other": [ { "fr": "Autre avertissement (étiquette numérique).", "en": "Other warning (digital label)." } ]
+    }
+  },
+
+  "info": {
+    "responsible": "Raison sociale, adresse",
+    "legal": { "fr": "Mention légale.", "en": "Legal notice." }
+  }
+}

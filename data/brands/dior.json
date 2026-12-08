@@ -1,0 +1,83 @@
+{
+  "name": "DIOR",
+  "tagline": { "en": "Parfums Christian Dior", "fr": "Parfums Christian Dior", "zh": "克里斯汀迪奥香水" },
+  "logo": "assets/dior-logo.svg",
+  "logoRatio": 3.3125,
+  "website": "https://www.dior.com/fr_fr/beauty",
+  "shopUrl": "https://www.dior.com/fr_fr/beauty/parfums",
+  "websiteCn": "https://www.dior.cn",
+  "shopUrlCn": "https://www.dior.cn",
+  "contactEmail": null,
+  "defaultLang": "fr",
+  "languages": ["fr", "en"],
+  "theme": {
+    "bg": "#F8F8F8",
+    "surface": "#FFFFFF",
+    "ink": "#0B0C0D",
+    "text": "#33383C",
+    "muted": "#5D676C",
+    "line": "#E5E5E5",
+    "accent": "#7B8487",
+    "accentInk": "#FFFFFF",
+    "stage": "#F2F2F4",
+    "radius": "6px",
+    "fontDisplay": "'Atacama', 'Newsreader', 'Times New Roman', serif",
+    "fontBody": "'Hellix', 'DM Sans', Arial, sans-serif",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..600&family=DM+Sans:opsz,wght@9..40,300..600&display=swap",
+    "fontFaces": [
+      { "family": "Atacama", "src": "assets/fonts/dior/Atacama-VF.woff2", "weight": "100 900", "style": "normal" },
+      { "family": "Atacama", "src": "assets/fonts/dior/Atacama-Italic-VF.woff2", "weight": "100 900", "style": "italic" },
+      { "family": "Hellix", "src": "assets/fonts/dior/Hellix-Light.woff2", "weight": "300" },
+      { "family": "Hellix", "src": "assets/fonts/dior/Hellix-Regular.woff2", "weight": "400" },
+      { "family": "Hellix", "src": "assets/fonts/dior/Hellix-Medium.woff2", "weight": "500" },
+      { "family": "Hellix", "src": "assets/fonts/dior/Hellix-Bold.woff2", "weight": "700" }
+    ]
+  },
+  "labels": {
+    "fr": {
+      "lblEssence": "Description",
+      "lblIngredients": "Composition",
+      "tFormula": "Ingrédients",
+      "lblUsage": "Utilisation",
+      "tRitual": "Conseils d'utilisation",
+      "lblPlanet": "Environnement",
+      "tPlanet": "Tri & Environnement",
+      "packaging": "Consigne de tri",
+      "lblInfo": "Informations",
+      "tInfo": "Informations légales",
+      "tInside": "Au cœur",
+      "buy": "Retrouver sur dior.com",
+      "buyShort": "Dior.com"
+    },
+    "en": {
+      "lblEssence": "Description",
+      "lblIngredients": "Composition",
+      "tFormula": "Ingredients",
+      "lblUsage": "Usage",
+      "tRitual": "How to use",
+      "lblPlanet": "Environment",
+      "tPlanet": "Sorting & Environment",
+      "packaging": "Sorting instructions",
+      "lblInfo": "Information",
+      "tInfo": "Legal information",
+      "tInside": "At the core",
+      "buy": "Find it on dior.com",
+      "buyShort": "Dior.com"
+    },
+    "zh": {
+      "lblEssence": "产品简介",
+      "lblIngredients": "成分",
+      "tFormula": "成分",
+      "lblUsage": "使用",
+      "tRitual": "使用方法",
+      "lblPlanet": "环保",
+      "tPlanet": "分类与环保",
+      "packaging": "分类投放指引",
+      "lblInfo": "信息",
+      "tInfo": "法定信息",
+      "tInside": "核心成分",
+      "buy": "前往迪奥官网",
+      "buyShort": "官网"
+    }
+  }
+}

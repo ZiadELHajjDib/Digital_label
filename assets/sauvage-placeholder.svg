@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a1226"/>
+      <stop offset=".3" stop-color="#2a3a60"/>
+      <stop offset=".55" stop-color="#16213f"/>
+      <stop offset="1" stop-color="#070d1c"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8e949a"/>
+      <stop offset=".35" stop-color="#e9ecee"/>
+      <stop offset="1" stop-color="#7f858b"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="452" rx="105" ry="10" fill="url(#shadow)"/>
+  <path d="M138 214Q138 186 166 178H234Q262 186 262 214V430Q262 450 242 450H158Q138 450 138 430Z" fill="url(#glass)"/>
+  <rect x="152" y="206" width="8" height="226" rx="4" fill="#fff" fill-opacity=".16"/>
+  <rect x="170" y="118" width="60" height="64" rx="3" fill="url(#cap)"/>
+  <rect x="170" y="150" width="60" height="1" fill="#fff" fill-opacity=".6"/>
+  <text x="200" y="318" text-anchor="middle" font-family="Georgia, serif" font-size="20" letter-spacing="1" fill="#e8ebef">DIOR</text>
+  <rect x="180" y="332" width="40" height=".8" fill="#9aa3ad"/>
+  <text x="200" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="3" fill="#c9ced6">SAUVAGE</text>
+  <text x="200" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="6" letter-spacing="1.5" fill="#8f98a4">LOTION APRÈS-RASAGE</text>
+</svg>

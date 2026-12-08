@@ -1,0 +1,98 @@
+{
+  "id": "demo",
+  "brand": "maison",
+  "category": { "en": "Skincare", "fr": "Soin du visage" },
+  "name": { "en": "Radiance Serum", "fr": "Sérum Éclat" },
+  "subtitle": { "en": "Brightening concentrate with vitamin C", "fr": "Concentré illuminateur à la vitamine C" },
+  "image": "assets/product-placeholder.svg",
+  "size": "30 mL / 1.0 fl oz",
+  "pao": "6M",
+  "buyUrl": "https://example.com/shop/radiance-serum",
+  "suitableFor": { "en": "All skin types", "fr": "Tous types de peau" },
+  "description": {
+    "en": "A weightless, fast-absorbing serum that visibly evens skin tone and restores luminosity.",
+    "fr": "Un sérum léger à absorption rapide qui unifie visiblement le teint et restitue l'éclat."
+  },
+  "benefits": [
+    { "title": { "en": "Brightens", "fr": "Illumine" }, "text": { "en": "Visibly more radiant complexion.", "fr": "Teint visiblement plus lumineux." } },
+    { "title": { "en": "Hydrates", "fr": "Hydrate" }, "text": { "en": "Comfort that lasts throughout the day.", "fr": "Un confort qui dure toute la journée." } },
+    { "title": { "en": "Protects", "fr": "Protège" }, "text": { "en": "Antioxidants help defend against daily stress.", "fr": "Les antioxydants aident à protéger du stress quotidien." } }
+  ],
+  "claims": [
+    { "en": "Vegan", "fr": "Vegan" },
+    { "en": "Cruelty-free", "fr": "Non testé sur les animaux" },
+    { "en": "Fragrance-free", "fr": "Sans parfum" },
+    { "en": "Dermatologically tested", "fr": "Testé dermatologiquement" }
+  ],
+  "keyIngredients": [
+    { "name": "Vitamin C", "text": { "en": "Brightens and evens skin tone.", "fr": "Illumine et unifie le teint." } },
+    { "name": "Hyaluronic acid", "text": { "en": "Plumps and hydrates.", "fr": "Repulpe et hydrate." } },
+    { "name": "Niacinamide", "text": { "en": "Refines skin texture.", "fr": "Affine le grain de peau." } }
+  ],
+  "ingredients": [
+    { "inci": "Aqua (Water)", "function": { "en": "Solvent", "fr": "Solvant" } },
+    { "inci": "Glycerin", "function": { "en": "Moisturising", "fr": "Hydratant" } },
+    { "inci": "Ascorbyl Glucoside", "function": { "en": "Brightening, antioxidant", "fr": "Éclat, antioxydant" } },
+    { "inci": "Niacinamide", "function": { "en": "Skin-conditioning", "fr": "Soin de la peau" } },
+    { "inci": "Propanediol", "function": { "en": "Humectant", "fr": "Humectant" } },
+    { "inci": "Sodium Hyaluronate", "function": { "en": "Moisturising", "fr": "Hydratant" } },
+    { "inci": "Tocopherol", "function": { "en": "Antioxidant", "fr": "Antioxydant" } },
+    { "inci": "Xanthan Gum", "function": { "en": "Texture", "fr": "Texture" } },
+    { "inci": "Citric Acid", "function": { "en": "pH adjuster", "fr": "Ajusteur de pH" } },
+    { "inci": "Limonene", "function": { "en": "Fragrance component", "fr": "Composant de parfum" }, "allergen": true },
+    { "inci": "Phenoxyethanol", "function": { "en": "Preservative", "fr": "Conservateur" } }
+  ],
+  "usage": {
+    "steps": [
+      { "en": "Apply 2–3 drops to clean, dry skin, morning and evening.", "fr": "Appliquer 2 à 3 gouttes sur une peau propre et sèche, matin et soir." },
+      { "en": "Press gently from the centre of the face outwards.", "fr": "Presser délicatement du centre du visage vers l'extérieur." },
+      { "en": "Follow with moisturiser and, in the morning, sunscreen.", "fr": "Poursuivre avec une crème hydratante et, le matin, un écran solaire." }
+    ],
+    "warnings": [
+      { "en": "For external use only. Avoid contact with eyes.", "fr": "Usage externe uniquement. Éviter le contact avec les yeux." },
+      { "en": "Discontinue use if irritation occurs and consult a doctor if it persists.", "fr": "Cesser l'utilisation en cas d'irritation et consulter un médecin si elle persiste." },
+      { "en": "Keep out of reach of children.", "fr": "Tenir hors de portée des enfants." },
+      { "en": "Store away from direct sunlight and heat.", "fr": "Conserver à l'abri de la lumière directe et de la chaleur." }
+    ]
+  },
+  "sustainability": {
+    "packaging": [
+      { "part": { "en": "Bottle", "fr": "Flacon" }, "material": { "en": "Glass", "fr": "Verre" }, "disposal": "recycle" },
+      { "part": { "en": "Pipette", "fr": "Pipette" }, "material": { "en": "PP / Rubber", "fr": "PP / Caoutchouc" }, "disposal": "trash" },
+      { "part": { "en": "Carton", "fr": "Étui" }, "material": { "en": "FSC® paper", "fr": "Papier FSC®" }, "disposal": "recycle" }
+    ],
+    "notes": [
+      { "en": "Bottle made from 30% recycled glass.", "fr": "Flacon en verre recyclé à 30 %." },
+      { "en": "Refill available in selected stores.", "fr": "Recharge disponible dans certaines boutiques." }
+    ],
+    "certifications": ["FSC®", "Leaping Bunny"]
+  },
+  "label": {
+    "netContent": "30 mL / 1.0 fl oz",
+    "shelfLife": { "en": "6 months after opening", "fr": "6 mois après ouverture" },
+    "registrant": { "name": "Example Laboratories SAS", "address": "75000 Paris, France" },
+    "manufacturer": { "name": "Example Laboratories SAS", "address": "75000 Paris, France" },
+    "origin": { "en": "France", "fr": "France" },
+    "warnings": {
+      "critical": [
+        { "en": "For external use only.", "fr": "Usage externe uniquement." },
+        { "en": "Keep out of reach of children.", "fr": "Tenir hors de portée des enfants." }
+      ],
+      "other": [
+        { "en": "Avoid contact with eyes.", "fr": "Éviter le contact avec les yeux." },
+        { "en": "Discontinue use if irritation occurs.", "fr": "Cesser l'utilisation en cas d'irritation." },
+        { "en": "Store away from direct sunlight and heat.", "fr": "Conserver à l'abri de la lumière directe et de la chaleur." }
+      ]
+    }
+  },
+  "info": {
+    "batch": "B24-0917",
+    "manufactured": "2026-03",
+    "origin": { "en": "Made in France", "fr": "Fabriqué en France" },
+    "responsible": "Example Laboratories SAS, 75000 Paris, France",
+    "legal": {
+      "en": "Please keep the packaging for reference. Information on this page may be updated; the packaging remains the legal reference.",
+      "fr": "Conserver l'emballage pour référence. Les informations de cette page peuvent évoluer ; l'emballage fait foi."
+    }
+  }
+}

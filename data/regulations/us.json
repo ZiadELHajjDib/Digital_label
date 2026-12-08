@@ -1,0 +1,19 @@
+{
+  "id": "us",
+  "status": "demo rules, to be validated by the regulatory team",
+  "name": { "en": "United States", "fr": "États-Unis", "zh": "美国" },
+  "languages": ["en"],
+  "defaultLang": "en",
+  "cjk": false,
+  "data": "label",
+  "blocks": [
+    { "id": "identity", "required": true, "facts": ["net", "origin"], "requiredFacts": ["net"], "lead": true },
+    { "id": "composition", "required": true, "names": "inci" },
+    { "id": "batch" },
+    { "id": "usage", "required": true },
+    { "id": "warnings", "required": true },
+    { "id": "companies", "required": true, "rows": ["registrant", "contact", "manufacturer", "origin"], "requires": ["registrant", "contact"] },
+    { "id": "recycling" },
+    { "id": "footprint" }
+  ]
+}

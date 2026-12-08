@@ -1,0 +1,19 @@
+{
+  "id": "eu",
+  "status": "demo rules, to be validated by the regulatory team",
+  "name": { "en": "Europe", "fr": "Europe", "zh": "欧洲" },
+  "languages": ["fr", "en"],
+  "defaultLang": "fr",
+  "cjk": false,
+  "data": "label",
+  "blocks": [
+    { "id": "identity", "required": true, "facts": ["net", "shelf", "origin"], "requiredFacts": ["net"], "lead": true },
+    { "id": "composition", "required": true, "names": "inci" },
+    { "id": "batch" },
+    { "id": "usage", "required": true },
+    { "id": "warnings", "required": true },
+    { "id": "companies", "required": true, "rows": ["registrant", "manufacturer", "license"], "requires": ["registrant"] },
+    { "id": "recycling" },
+    { "id": "footprint" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "LOUIS VUITTON",
+  "tagline": { "en": "Louis Vuitton", "fr": "Louis Vuitton", "zh": "路易威登" },
+  "logo": "assets/lv-logo.svg",
+  "logoRatio": 9.6667,
+  "website": "https://fr.louisvuitton.com/fra-fr/parfums-beaute/tous-les-parfums/_/N-t1hojbvl",
+  "shopUrl": "https://fr.louisvuitton.com/fra-fr/parfums-beaute/tous-les-parfums/_/N-t1hojbvl",
+  "contactEmail": null,
+  "defaultLang": "fr",
+  "languages": ["fr", "en"],
+  "theme": {
+    "skin": "lv",
+    "bg": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "ink": "#000000",
+    "text": "#1A1A1A",
+    "muted": "#6E6E6E",
+    "line": "#E6E6E6",
+    "accent": "#1A1A1A",
+    "accentInk": "#FFFFFF",
+    "stage": "#F2F2F2",
+    "radius": "999px",
+    "logoHeight": "18px",
+    "fontDisplay": "'Louis Vuitton Web', 'Jost', 'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "fontBody": "'Louis Vuitton Web', 'Jost', 'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap"
+  }
+}

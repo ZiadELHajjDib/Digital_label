@@ -1,0 +1,20 @@
+{
+  "id": "cn",
+  "status": "demo rules, to be validated by the regulatory team",
+  "name": { "en": "China", "fr": "Chine", "zh": "中国" },
+  "languages": ["zh"],
+  "defaultLang": "zh",
+  "cjk": true,
+  "layout": "dense",
+  "data": "labelCn",
+  "notice": { "zh": "以下信息已标示于产品包装：产品名称、注册备案编号、注册人/备案人名称、净含量、限期使用日期、批号及主要安全警示。" },
+  "blocks": [
+    { "id": "identity", "required": true, "facts": ["net", "shelf"], "requiredFacts": ["net"] },
+    { "id": "companies", "required": true, "rows": ["registration", "registrant", "responsible", "manufacturer", "origin", "standard", "license"], "requires": ["registration", "registrant", "responsible", "manufacturer", "standard"] },
+    { "id": "composition", "required": true, "names": "local" },
+    { "id": "batch" },
+    { "id": "usage", "required": true },
+    { "id": "warnings", "required": true },
+    { "id": "notice", "required": true }
+  ]
+}

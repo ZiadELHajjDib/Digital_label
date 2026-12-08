@@ -1,0 +1,31 @@
+{
+  "name": "BRAND",
+  "tagline": { "fr": "Signature de la marque", "en": "Brand tagline" },
+  "logo": "assets/brand-logo.svg",
+  "logoRatio": 3,
+  "website": "https://example.com",
+  "shopUrl": "https://example.com/shop",
+  "contactEmail": null,
+  "defaultLang": "fr",
+  "languages": ["fr", "en"],
+  "theme": {
+    "bg": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "ink": "#111111",
+    "text": "#111111",
+    "muted": "#666666",
+    "line": "#E5E5E5",
+    "accent": "#999999",
+    "accentInk": "#FFFFFF",
+    "stage": "#F2F2F2",
+    "radius": "0px",
+    "fontDisplay": "'Brand Serif', Georgia, serif",
+    "fontBody": "'Brand Sans', Arial, sans-serif",
+    "fontsUrl": null,
+    "fontFaces": []
+  },
+  "labels": {
+    "fr": { "tFormula": "Ingrédients" },
+    "en": { "tFormula": "Ingredients" }
+  }
+}

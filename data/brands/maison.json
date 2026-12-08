@@ -1,0 +1,23 @@
+{
+  "name": "MAISON",
+  "tagline": { "en": "Beauty, by design", "fr": "La beauté, par essence" },
+  "logo": null,
+  "website": "https://example.com",
+  "shopUrl": "https://example.com/shop",
+  "contactEmail": "care@example.com",
+  "defaultLang": "en",
+  "languages": ["en", "fr"],
+  "theme": {
+    "bg": "#F7F4EF",
+    "surface": "#FFFFFF",
+    "ink": "#151515",
+    "muted": "#77716A",
+    "line": "#E4DED5",
+    "accent": "#9C7A4B",
+    "accentInk": "#FFFFFF",
+    "fontDisplay": "'Cormorant Garamond', 'Times New Roman', serif",
+    "fontBody": "'Inter', system-ui, sans-serif",
+    "fontsUrl": null,
+    "radius": "2px"
+  }
+}

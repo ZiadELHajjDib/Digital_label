@@ -1,0 +1,28 @@
+{
+  "name": "MAISON FRANCIS KURKDJIAN",
+  "tagline": { "en": "Maison Francis Kurkdjian", "fr": "Maison Francis Kurkdjian", "zh": "弗朗西斯·库尔吉安" },
+  "logo": "assets/mfk-logo.svg",
+  "logoRatio": 1,
+  "website": "https://www.franciskurkdjian.com/eu-fr",
+  "shopUrl": "https://www.franciskurkdjian.com/eu-fr",
+  "contactEmail": null,
+  "defaultLang": "fr",
+  "languages": ["fr", "en"],
+  "theme": {
+    "skin": "mfk",
+    "bg": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "ink": "#535359",
+    "text": "#535359",
+    "muted": "#8B8B91",
+    "line": "#DFDFDF",
+    "accent": "#AC9270",
+    "accentInk": "#FFFFFF",
+    "stage": "#F5F5F5",
+    "radius": "0px",
+    "logoHeight": "46px",
+    "fontDisplay": "'BauerBodoni-roman', 'Bodoni Moda', 'Bodoni 72', 'Didot', serif",
+    "fontBody": "'Post Grotesk', 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Hanken+Grotesk:wght@300;400;500&display=swap"
+  }
+}

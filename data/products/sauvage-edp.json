@@ -1,0 +1,115 @@
+{
+  "id": "sauvage-edp",
+  "brand": "dior",
+  "category": { "fr": "Parfums pour homme", "en": "Men's fragrance", "zh": "男士香水" },
+  "name": { "fr": "Sauvage", "en": "Sauvage", "zh": "旷野男士" },
+  "subtitle": { "fr": "Eau de Parfum", "en": "Eau de Parfum", "zh": "香水" },
+  "image": "assets/sauvage-placeholder.svg",
+  "heroImage": "assets/sauvage/hero.webp",
+  "cutout": "assets/sauvage/cutout.png",
+  "heroTitle": false,
+  "size": "100 ml",
+  "buyUrl": "https://www.dior.com/fr_fr/beauty/products/sauvage-eau-de-parfum-Y0785220.html",
+  "buyUrlCn": "https://www.dior.cn/zh_cn/beauty/products/Y0785220_F078522009",
+  "description": {
+    "fr": "Un parfum puissant et sensuel. La fraîcheur d'une bergamote de Calabre juteuse et épicée rencontre la sensualité d'un accord d'extrait de vanille de Papouasie-Nouvelle-Guinée, mystérieux et enveloppant, pour un sillage puissant et noble.",
+    "en": "A powerful and sensual fragrance. The freshness of a juicy, spicy Calabrian bergamot meets the sensuality of a mysterious, enveloping Papua New Guinea vanilla extract accord, for a powerful and noble sillage.",
+    "zh": "一款强劲而性感的香水。卡拉布里亚香柠檬的清新、多汁与辛香，邂逅巴布亚新几内亚香草精萃的神秘与温暖，散发强劲而高贵的尾调。"
+  },
+  "keyIngredients": [
+    { "name": { "fr": "Bergamote de Calabre", "en": "Calabrian bergamot", "zh": "卡拉布里亚香柠檬" }, "text": { "fr": "Fraîche, juteuse et épicée", "en": "Fresh, juicy and spicy", "zh": "清新、多汁、带辛香" } },
+    { "name": { "fr": "Patchouli", "en": "Patchouli", "zh": "广藿香" }, "text": { "fr": "Boisé, terreux, camphré", "en": "Woody, earthy, camphoraceous", "zh": "木质、泥土与樟脑气息" } },
+    { "name": { "fr": "Vanille de Papouasie-Nouvelle-Guinée", "en": "Papua New Guinea vanilla", "zh": "巴布亚新几内亚香草" }, "text": { "fr": "Extrait aux accents subtilement fumés", "en": "Extract with subtly smoky accents", "zh": "带淡淡烟熏气息的精萃" } }
+  ],
+  "ingredients": [
+    { "inci": "Alcohol Denat.", "zh": "变性乙醇" },
+    { "inci": "Parfum (Fragrance)", "zh": "香精" },
+    { "inci": "Aqua (Water)", "zh": "水" },
+    { "inci": "Limonene", "zh": "柠檬烯", "allergen": true },
+    { "inci": "Linalool", "zh": "芳樟醇", "allergen": true },
+    { "inci": "Citronellol", "zh": "香茅醇", "allergen": true },
+    { "inci": "Geraniol", "zh": "香叶醇", "allergen": true },
+    { "inci": "Citral", "zh": "柠檬醛", "allergen": true },
+    { "inci": "Coumarin", "zh": "香豆素", "allergen": true },
+    { "inci": "Benzyl Benzoate", "zh": "苯甲酸苄酯", "allergen": true },
+    { "inci": "Benzyl Salicylate", "zh": "水杨酸苄酯", "allergen": true }
+  ],
+  "usage": {
+    "steps": [
+      { "fr": "Vaporiser sur la peau, à environ 20 cm, au niveau du cou et des poignets.", "en": "Spray onto the skin from about 20 cm away, on the neck and wrists.", "zh": "距离肌肤约20厘米，喷于颈部和手腕。" }
+    ],
+    "warnings": [
+      { "fr": "Usage externe uniquement. Éviter le contact avec les yeux.", "en": "For external use only. Avoid contact with eyes.", "zh": "仅供外用，避免接触眼睛。" },
+      { "fr": "Inflammable. Tenir à l'écart de toute flamme ou source de chaleur.", "en": "Flammable. Keep away from flames and sources of heat.", "zh": "易燃，请远离明火和热源。" },
+      { "fr": "Cesser l'utilisation en cas d'irritation. Tenir hors de portée des enfants.", "en": "Discontinue use if irritation occurs. Keep out of reach of children.", "zh": "如出现不适请停止使用，并置于婴幼儿接触不到之处。" }
+    ]
+  },
+  "sustainability": {
+    "packaging": [
+      { "part": { "fr": "Flacon en verre", "en": "Glass bottle", "zh": "玻璃瓶身" }, "material": { "fr": "À déposer dans le bac de tri du verre", "en": "Place in the glass sorting bin", "zh": "请投放至玻璃回收箱" }, "disposal": "recycle" },
+      { "part": { "fr": "Vaporisateur", "en": "Spray pump", "zh": "喷头" }, "material": { "fr": "À déposer dans le bac des ordures ménagères", "en": "Place in the general waste bin", "zh": "请投放至其他垃圾箱" }, "disposal": "trash" },
+      { "part": { "fr": "Capot", "en": "Cap", "zh": "瓶盖" }, "material": { "fr": "À déposer dans le bac de tri", "en": "Place in the sorting bin", "zh": "请投放至可回收物箱" }, "disposal": "recycle" },
+      { "part": { "fr": "Étui", "en": "Carton", "zh": "外盒" }, "material": { "fr": "À déposer dans le bac de tri", "en": "Place in the sorting bin", "zh": "请投放至可回收物箱" }, "disposal": "recycle" },
+      { "part": { "fr": "Film, calage, notice", "en": "Film, cushioning, leaflet", "zh": "薄膜、内托、说明书" }, "material": { "fr": "À déposer dans le bac de tri", "en": "Place in the sorting bin", "zh": "请投放至可回收物箱" }, "disposal": "recycle" }
+    ],
+    "notes": [
+      { "fr": "Flacon rechargeable : formats 30 ml et 100 ml, avec la recharge Sauvage Eau de Parfum.", "en": "Refillable bottle: 30 ml and 100 ml sizes, with the Sauvage Eau de Parfum refill.", "zh": "瓶身可补充：30毫升和100毫升规格，可使用旷野男士香水补充装。" },
+      { "fr": "Tous les emballages de votre produit sont à trier.", "en": "All packaging of your product should be sorted.", "zh": "产品的所有包装均需分类投放。" }
+    ],
+    "footprint": [
+      { "label": { "fr": "Empreinte carbone", "en": "Carbon footprint", "zh": "碳足迹" }, "value": { "fr": "1,1 kg CO₂e par flacon de 100 ml", "en": "1.1 kg CO₂e per 100 ml bottle", "zh": "每瓶100毫升约1.1千克二氧化碳当量" } },
+      { "label": { "fr": "Emballage recyclable", "en": "Recyclable packaging", "zh": "可回收包装" }, "value": { "fr": "85 % du poids de l'emballage", "en": "85% of packaging weight", "zh": "占包装重量的85%" } },
+      { "label": { "fr": "Rechargeable", "en": "Refillable", "zh": "可补充" }, "value": { "fr": "Oui, formats 30 ml et 100 ml", "en": "Yes, 30 ml and 100 ml sizes", "zh": "是，30毫升和100毫升规格" } }
+    ]
+  },
+  "label": {
+    "netContent": "100 ml",
+    "registrant": { "name": "Parfums Christian Dior", "address": "33 avenue Hoche, 75008 Paris, France" },
+    "manufacturer": { "name": "LVMH Fragrance Brands", "address": "Avenue Latécoère, 45800 Saint-Jean-de-Braye, France" },
+    "origin": { "fr": "France", "en": "France" },
+    "warnings": {
+      "critical": [
+        { "fr": "Usage externe uniquement.", "en": "For external use only." },
+        { "fr": "Inflammable. Tenir à l'écart de toute flamme ou source de chaleur.", "en": "Flammable. Keep away from flames and sources of heat." },
+        { "fr": "Tenir hors de portée des enfants.", "en": "Keep out of reach of children." }
+      ],
+      "other": [
+        { "fr": "Éviter le contact avec les yeux.", "en": "Avoid contact with eyes." },
+        { "fr": "Cesser l'utilisation en cas d'irritation.", "en": "Discontinue use if irritation occurs." },
+        { "fr": "Conserver à l'abri de la lumière directe et de la chaleur.", "en": "Store away from direct sunlight and heat." }
+      ]
+    }
+  },
+  "labelCn": {
+    "name": "迪奥旷野男士香水",
+    "registration": "国妆网备进字(沪)20260001234",
+    "registrant": { "name": "Parfums Christian Dior S.A.", "address": "33 avenue Hoche, 75008 Paris, 法国" },
+    "responsible": { "name": "上海路威酩轩香水化妆品有限公司", "address": "上海市黄浦区南京西路389号明天广场" },
+    "manufacturer": { "name": "LVMH Fragrance Brands", "address": "Avenue Latécoère, 45800 Saint-Jean-de-Braye, 法国", "license": null },
+    "origin": "法国",
+    "standard": "Q/PCD 0012-2025",
+    "netContent": "100 毫升 (mL)",
+    "shelfLife": "36 个月",
+    "usage": "距离肌肤约20厘米，喷于颈部和手腕。",
+    "warnings": {
+      "critical": [
+        "仅供外用。",
+        "易燃液体，请远离明火和热源。",
+        "请置于婴幼儿接触不到之处。"
+      ],
+      "other": [
+        "避免接触眼睛。",
+        "如出现不适，请立即停止使用。",
+        "请避免阳光直射，置于阴凉处保存。"
+      ]
+    }
+  },
+  "info": {
+    "responsible": "Parfums Christian Dior, 33 avenue Hoche, 75008 Paris, France",
+    "legal": {
+      "fr": "Conserver l'emballage pour référence. Les informations de cette page peuvent évoluer ; l'emballage fait foi.",
+      "en": "Please keep the packaging for reference. Information on this page may be updated; the packaging remains the legal reference.",
+      "zh": "请保留包装以备查阅。本页信息可能更新，以产品包装为准。"
+    }
+  }
+}
